@@ -1,9 +1,9 @@
 {
   "is_ad_show": true,
   "intra_click_count": 1,
-  "intra_ad": "/6499/example/interstitial",
-  "reward_ad": "/6499/example/rewarded",
-  "native_ad": "/6499/example/native",
-  "banner_ad": "/6499/example/banner",
-  "open_ad": "/6499/example/app-open"
+  "intra_ad": "/21753324030,22829501112/com.plugin.indianbikedrivingcheatcodes.indianbikecheatcode.rgstool.rgscheatcodes_Interstitial",
+  "reward_ad": "/21753324030,22829501112/com.plugin.indianbikedrivingcheatcodes.indianbikecheatcode.rgstool.rgscheatcodes_Rewarded",
+  "native_ad": "/21753324030,22829501112/com.plugin.indianbikedrivingcheatcodes.indianbikecheatcode.rgstool.rgscheatcodes_Native",
+  "banner_ad": "/21753324030,22829501112/com.plugin.indianbikedrivingcheatcodes.indianbikecheatcode.rgstool.rgscheatcodes_Banner",
+  "open_ad": "/21753324030,22829501112/com.plugin.indianbikedrivingcheatcodes.indianbikecheatcode.rgstool.rgscheatcodes_AppOpen"
 }
